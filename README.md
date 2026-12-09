@@ -24,7 +24,11 @@ npm run preview
 
 배포할 때는 `npm run build`로 생성되는 `dist/` 디렉터리를 사용합니다. 정적 호스팅 설정에서 빌드 명령은 `npm run build`, 출력 디렉터리는 `dist`로 지정합니다. 현재 에셋 경로는 도메인 루트(`/`) 배포를 기준으로 작성되어 있습니다.
 
-이 저장소 업로드 자체로 GitHub Pages 배포가 설정되지는 않습니다.
+`main` 브랜치에 푸시하면 `.github/workflows/deploy.yml`이 의존성 설치, Vite 빌드, GitHub Pages 배포를 자동으로 진행합니다. Actions 탭에서 수동 실행도 가능합니다.
+
+배포 주소: **https://lawmunip.com/**
+
+저장소의 Settings → Pages에서 Source는 **GitHub Actions**, Custom domain은 **lawmunip.com**, Enforce HTTPS는 활성화 상태를 유지합니다. 도메인은 Pages 설정에서 관리하며, Actions 배포에는 별도 `CNAME` 파일이 필요하지 않습니다.
 
 ## 주요 구성
 
